@@ -12,6 +12,9 @@ chardup() // duplicate a single character
 
 */
 
+// Function-like macro for the putschar function
+#define putschar(x) write(1, chardup(x), 1)
+
 char *chardup(const char c) {
 	static char buf[2];
 	char *p;
