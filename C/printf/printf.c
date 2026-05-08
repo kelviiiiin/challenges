@@ -43,6 +43,9 @@ int puts(const char *str) {
 }
 
 int main() {
-	puts("Hello World");
+	// Testing both the functions
+	char *p;
+	p = chardup('X');
+	puts(p);
 	return 0;
 }
