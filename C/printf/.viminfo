@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1778219879,,"wq"
+|2,0,1778220195,,"wq"
 :q
 |2,0,1778218773,,"q"
 :q!
@@ -29,38 +29,90 @@
 # Registers:
 
 # File marks:
-'0  28  5  ~/includes/x86args.h
-|4,48,28,5,1778219879,"~/includes/x86args.h"
-'1  71  30  ~/printf.c
-|4,49,71,30,1778219690,"~/printf.c"
-'2  57  8  ~/printf.c
-|4,50,57,8,1778219037,"~/printf.c"
-'3  54  8  ~/printf.c
-|4,51,54,8,1778219037,"~/printf.c"
-'4  1  0  ~/includes/printf.c
-|4,52,1,0,1778218773,"~/includes/printf.c"
-'5  1  0  ~/includes/printf.c
-|4,53,1,0,1778218773,"~/includes/printf.c"
-'6  19  18  ~/printf.c
-|4,54,19,18,1778218660,"~/printf.c"
-'7  19  18  ~/printf.c
-|4,55,19,18,1778218660,"~/printf.c"
-'8  19  18  ~/printf.c
-|4,56,19,18,1778218660,"~/printf.c"
+'0  3  8  /home/kelvin/challenges/.gitignore
+|4,48,3,8,1778220195,"/home/kelvin/challenges/.gitignore"
+'1  2  4  /home/kelvin/challenges/.gitignore
+|4,49,2,4,1778220170,"/home/kelvin/challenges/.gitignore"
+'2  2  4  /home/kelvin/challenges/.gitignore
+|4,50,2,4,1778220170,"/home/kelvin/challenges/.gitignore"
+'3  28  5  ~/includes/x86args.h
+|4,51,28,5,1778219879,"~/includes/x86args.h"
+'4  71  30  ~/printf.c
+|4,52,71,30,1778219690,"~/printf.c"
+'5  57  8  ~/printf.c
+|4,53,57,8,1778219037,"~/printf.c"
+'6  54  8  ~/printf.c
+|4,54,54,8,1778219037,"~/printf.c"
+'7  1  0  ~/includes/printf.c
+|4,55,1,0,1778218773,"~/includes/printf.c"
+'8  1  0  ~/includes/printf.c
+|4,56,1,0,1778218773,"~/includes/printf.c"
 '9  19  18  ~/printf.c
 |4,57,19,18,1778218660,"~/printf.c"
 
 # Jumplist (newest first):
+-'  3  8  /home/kelvin/challenges/.gitignore
+|4,39,3,8,1778220195,"/home/kelvin/challenges/.gitignore"
+-'  2  4  /home/kelvin/challenges/.gitignore
+|4,39,2,4,1778220181,"/home/kelvin/challenges/.gitignore"
+-'  2  4  /home/kelvin/challenges/.gitignore
+|4,39,2,4,1778220170,"/home/kelvin/challenges/.gitignore"
+-'  1  0  /home/kelvin/challenges/.gitignore
+|4,39,1,0,1778220133,"/home/kelvin/challenges/.gitignore"
+-'  1  0  /home/kelvin/challenges/.gitignore
+|4,39,1,0,1778220133,"/home/kelvin/challenges/.gitignore"
+-'  28  5  ~/includes/x86args.h
+|4,39,28,5,1778219879,"~/includes/x86args.h"
+-'  28  5  ~/includes/x86args.h
+|4,39,28,5,1778219879,"~/includes/x86args.h"
+-'  28  5  ~/includes/x86args.h
+|4,39,28,5,1778219879,"~/includes/x86args.h"
 -'  28  5  ~/includes/x86args.h
 |4,39,28,5,1778219879,"~/includes/x86args.h"
 -'  71  30  ~/printf.c
 |4,39,71,30,1778219690,"~/printf.c"
 -'  71  30  ~/printf.c
 |4,39,71,30,1778219690,"~/printf.c"
+-'  71  30  ~/printf.c
+|4,39,71,30,1778219690,"~/printf.c"
+-'  71  30  ~/printf.c
+|4,39,71,30,1778219690,"~/printf.c"
+-'  71  30  ~/printf.c
+|4,39,71,30,1778219690,"~/printf.c"
+-'  71  30  ~/printf.c
+|4,39,71,30,1778219690,"~/printf.c"
+-'  71  30  ~/printf.c
+|4,39,71,30,1778219690,"~/printf.c"
+-'  71  30  ~/printf.c
+|4,39,71,30,1778219690,"~/printf.c"
 -'  57  8  ~/printf.c
 |4,39,57,8,1778219208,"~/printf.c"
 -'  57  8  ~/printf.c
 |4,39,57,8,1778219208,"~/printf.c"
+-'  57  8  ~/printf.c
+|4,39,57,8,1778219208,"~/printf.c"
+-'  57  8  ~/printf.c
+|4,39,57,8,1778219208,"~/printf.c"
+-'  57  8  ~/printf.c
+|4,39,57,8,1778219208,"~/printf.c"
+-'  57  8  ~/printf.c
+|4,39,57,8,1778219208,"~/printf.c"
+-'  57  8  ~/printf.c
+|4,39,57,8,1778219208,"~/printf.c"
+-'  57  8  ~/printf.c
+|4,39,57,8,1778219208,"~/printf.c"
+-'  54  8  ~/printf.c
+|4,39,54,8,1778219037,"~/printf.c"
+-'  54  8  ~/printf.c
+|4,39,54,8,1778219037,"~/printf.c"
+-'  54  8  ~/printf.c
+|4,39,54,8,1778219037,"~/printf.c"
+-'  54  8  ~/printf.c
+|4,39,54,8,1778219037,"~/printf.c"
+-'  54  8  ~/printf.c
+|4,39,54,8,1778219037,"~/printf.c"
+-'  54  8  ~/printf.c
+|4,39,54,8,1778219037,"~/printf.c"
 -'  54  8  ~/printf.c
 |4,39,54,8,1778219037,"~/printf.c"
 -'  54  8  ~/printf.c
@@ -73,6 +125,78 @@
 |4,39,19,18,1778218783,"~/printf.c"
 -'  19  18  ~/printf.c
 |4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218783,"~/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
+-'  1  0  ~/includes/printf.c
+|4,39,1,0,1778218773,"~/includes/printf.c"
 -'  1  0  ~/includes/printf.c
 |4,39,1,0,1778218773,"~/includes/printf.c"
 -'  1  0  ~/includes/printf.c
@@ -97,162 +221,46 @@
 |4,39,19,18,1778218660,"~/printf.c"
 -'  19  18  ~/printf.c
 |4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
+-'  19  18  ~/printf.c
+|4,39,19,18,1778218660,"~/printf.c"
 -'  33  14  ~/printf.c
 |4,39,33,14,1778218429,"~/printf.c"
 -'  33  14  ~/printf.c
 |4,39,33,14,1778218429,"~/printf.c"
 -'  33  14  ~/printf.c
 |4,39,33,14,1778218429,"~/printf.c"
--'  33  14  ~/printf.c
-|4,39,33,14,1778218429,"~/printf.c"
--'  33  14  ~/printf.c
-|4,39,33,14,1778218429,"~/printf.c"
--'  33  14  ~/printf.c
-|4,39,33,14,1778218429,"~/printf.c"
--'  33  14  ~/printf.c
-|4,39,33,14,1778218429,"~/printf.c"
--'  33  14  ~/printf.c
-|4,39,33,14,1778218429,"~/printf.c"
--'  28  5  ~/includes/x86args.h
-|4,39,28,5,1778218355,"~/includes/x86args.h"
--'  28  5  ~/includes/x86args.h
-|4,39,28,5,1778218355,"~/includes/x86args.h"
--'  28  5  ~/includes/x86args.h
-|4,39,28,5,1778218355,"~/includes/x86args.h"
--'  28  5  ~/includes/x86args.h
-|4,39,28,5,1778218355,"~/includes/x86args.h"
--'  28  5  ~/includes/x86args.h
-|4,39,28,5,1778218355,"~/includes/x86args.h"
--'  28  5  ~/includes/x86args.h
-|4,39,28,5,1778218355,"~/includes/x86args.h"
--'  28  5  ~/includes/x86args.h
-|4,39,28,5,1778218355,"~/includes/x86args.h"
--'  28  5  ~/includes/x86args.h
-|4,39,28,5,1778218355,"~/includes/x86args.h"
--'  28  5  ~/includes/x86args.h
-|4,39,28,5,1778218355,"~/includes/x86args.h"
--'  28  5  ~/includes/x86args.h
-|4,39,28,5,1778218355,"~/includes/x86args.h"
--'  20  5  ~/includes/x86args.h
-|4,39,20,5,1778217063,"~/includes/x86args.h"
--'  20  5  ~/includes/x86args.h
-|4,39,20,5,1778217063,"~/includes/x86args.h"
--'  20  5  ~/includes/x86args.h
-|4,39,20,5,1778217063,"~/includes/x86args.h"
--'  20  5  ~/includes/x86args.h
-|4,39,20,5,1778217063,"~/includes/x86args.h"
--'  20  5  ~/includes/x86args.h
-|4,39,20,5,1778217063,"~/includes/x86args.h"
--'  20  5  ~/includes/x86args.h
-|4,39,20,5,1778217063,"~/includes/x86args.h"
--'  20  5  ~/includes/x86args.h
-|4,39,20,5,1778217063,"~/includes/x86args.h"
--'  20  5  ~/includes/x86args.h
-|4,39,20,5,1778217063,"~/includes/x86args.h"
--'  20  5  ~/includes/x86args.h
-|4,39,20,5,1778217063,"~/includes/x86args.h"
--'  20  5  ~/includes/x86args.h
-|4,39,20,5,1778217063,"~/includes/x86args.h"
--'  20  5  ~/includes/x86args.h
-|4,39,20,5,1778217063,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  1  0  ~/includes/x86args.h
-|4,39,1,0,1778216707,"~/includes/x86args.h"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  30  14  ~/printf.c
-|4,39,30,14,1778216649,"~/printf.c"
--'  67  0  ~/printf.c
-|4,39,67,0,1778216385,"~/printf.c"
--'  51  0  ~/printf.c
-|4,39,51,0,1778216385,"~/printf.c"
--'  61  0  ~/printf.c
-|4,39,61,0,1778216385,"~/printf.c"
--'  51  0  ~/printf.c
-|4,39,51,0,1778216385,"~/printf.c"
--'  54  0  ~/printf.c
-|4,39,54,0,1778216385,"~/printf.c"
--'  51  0  ~/printf.c
-|4,39,51,0,1778216385,"~/printf.c"
--'  51  0  ~/printf.c
-|4,39,51,0,1778216385,"~/printf.c"
--'  51  0  ~/printf.c
-|4,39,51,0,1778216385,"~/printf.c"
--'  51  0  ~/printf.c
-|4,39,51,0,1778216385,"~/printf.c"
 
 # History of marks within files (newest to oldest):
+
+> /home/kelvin/challenges/.gitignore
+	*	1778220193	0
+	"	3	8
+	^	3	9
+	.	3	8
+	+	4	0
+	+	3	8
 
 > ~/includes/x86args.h
 	*	1778219877	0
