@@ -15,6 +15,9 @@ chardup() // duplicate a single character
 // Function-like macro for the putschar function
 #define putschar(x) write(1, chardup(x), 1)
 
+// Include custom header file for spilling variable arguments from registers to the stack
+#include "x86args.h"
+
 char *chardup(const char c) {
 	static char buf[2];
 	char *p;
@@ -45,10 +48,26 @@ int puts(const char *str) {
 	return write(1, str, n);
 }
 
+// printf function signature
+int printf(const char *fmt, ...) {
+	// Use long for 64-bit addresses
+	unsigned long *p;
+
+	// Macro spills RDI, RSI, RDX, etc to memory
+	Args(p);
+
+	// Dereterence *p to get the address, then cast to char*
+	puts((unsigned char *)*p);
+
+	p++;
+
+	puts((unsigned char *)*p);
+
+	return 0;
+}
+
 int main() {
-	// Testing both the functions
-	char *p;
-	p = chardup('X');
-	puts(p);
+	// Testing the functions
+	printf("%s\n", "ARG 2", "ARG 3");
 	return 0;
 }
