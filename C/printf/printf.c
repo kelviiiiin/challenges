@@ -18,7 +18,7 @@ chardup() // duplicate a single character
 
 typedef unsigned char State;
 
-// Function-like macro for the putschar function
+// Function-like macro for the putchar function
 #define putchar(x) write(1, chardup(x), 1)
 
 // Include custom header file for spilling variable arguments from registers to the stack
@@ -54,6 +54,16 @@ int puts(const char *str) {
 	return write(1, str, n);
 }
 
+// int to char conversion for int case
+char *itoa(int n) {
+					unsigned int x, y;
+					unsigned int xs[10];
+					// 123 / 10 = 12 (3)
+					// 12 / 10 = 1 (2)
+					// (1) ...TBC
+
+				}
+
 // printf function signature
 int printf(const char *fmt, ...) {
 	// Use long for 64-bit addresses
@@ -85,8 +95,28 @@ int printf(const char *fmt, ...) {
 					putchar(*f);
 					s = Wait4char;
 					break;
+				// Case for sending string argument
+				case 's':
+					puts((unsigned char *)*p);
+					p++;
+					s = Wait4char;
+					break;
+				// Case for chars
+				case 'c':
+					putchar((unsigned char)*p);
+					p++;
+					s = Wait4char;
+					break;
+				
+				/*
+				Case for int. We need to convert the int into a char without using the
+				functions in the C standard library, so we write our own function
+				*/
+				
+				
 				default:
 					s = Wait4char;
+					p++;
 					break;
 			}
 		}
@@ -97,7 +127,12 @@ int printf(const char *fmt, ...) {
 }
 
 int main() {
-	// Testing the functions
-	printf("I love food");
+	// Testing printing
+	char *p;
+	p = "Kelvin";
+	char c;
+	c = 'I';
+	printf("%s loves food. %c am kelvin\n", p, c);
+
 	return 0;
 }
